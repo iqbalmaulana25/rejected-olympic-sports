@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> Competitive Waiting in Line: athletes queue for four years, and the gold goes to whoever complains the least. Britain sweeps.
+> Competitive Queueing: athletes train four years to stand in line, and gold goes to whoever complains least. Britain sweeps every time.

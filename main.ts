@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Competitive Waiting in Line: athletes queue for four years, and the gold goes to whoever complains the least. Britain sweeps.";
+  "Competitive Queueing: athletes train four years to stand in line, and gold goes to whoever complains least. Britain sweeps every time.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
